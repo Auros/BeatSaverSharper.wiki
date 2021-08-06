@@ -85,13 +85,13 @@ Search and filter using an instance of `SearchTextFilterOption`.
 var noodleExtensionMaps = await beatSaver.SearchBeatmaps(new SearchTextFilterOption
 {
     NoodleExtensions = true
-};
+});
 
 var rankedFullSpreadMaps = await beatSaver.SearchBeatmaps(new SearchTextFilterOption
 {
     Ranked = true,
     FullSpread = true,
-};
+});
 ```
 
 Want to move to the next page? You can!
