@@ -68,7 +68,7 @@ var denyah = await beatSaver.User("dEnYaH_");
 
 Get the maps that a user has made.
 ```cs
-var bobbie = await beatSaver.Beatmap(4284355);
+var bobbie = await beatSaver.User(4284355);
 var bobbieMaps = await bobbie.Beatmaps(); // Returns a page!
 ```
 
