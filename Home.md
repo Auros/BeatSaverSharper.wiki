@@ -36,22 +36,22 @@ var weAreBack = await beatSaver.Beatmap("d00c"); // d00c is the key of the map.
 
 You can also get a Beatmap by hash.
 ```cs
-var backFromWhere = await beatSaver.Beatmap("f6dbd83b699872e2e42c2fc90337ef0ac2ab8f30");
+var backFromWhere = await beatSaver.BeatmapByHash("f6dbd83b699872e2e42c2fc90337ef0ac2ab8f30");
 ```
 
 Downloading the cover.
 ```cs
-await backFromWhere.DownloadCoverImage(/* optional IProgress<double> */);
+await backFromWhere.LatestVersion.DownloadCoverImage(/* optional IProgress<double> */);
 ```
 
 Downloading the ZIP.
 ```cs
-await backFromWhere.DownloadZIP(/* optional IProgress<double> */);
+await backFromWhere.LatestVersion.DownloadZIP(/* optional IProgress<double> */);
 ```
 
 Downloading the audio preview.
 ```cs
-await backFromWhere.DownloadPreview(/* optional IProgress<double> */)
+await backFromWhere.LatestVersion.DownloadPreview(/* optional IProgress<double> */)
 ```
 
 ## Users
