@@ -58,12 +58,12 @@ await backFromWhere.DownloadPreview(/* optional IProgress<double> */)
 
 Getting a user.
 ```cs
-var reaxt = await beatSaver.Beatmap(4235136);
+var reaxt = await beatSaver.User(4235136);
 ```
 
 You can also get a user by username. This must be exact, but case doesn't matter.
 ```cs
-var denyah = await beatSaver.Beatmap("dEnYaH_");
+var denyah = await beatSaver.User("dEnYaH_");
 ```
 
 Get the maps that a user has made.
